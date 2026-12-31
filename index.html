@@ -204,68 +204,245 @@
 
     <main id="spa-root" class="flex-grow">
 <div class="spa-view" data-route="/">
-<!-- HERO -->
-<section class="relative pt-8 pb-14 sm:pt-20 sm:pb-24 border-b-2 border-brightgold/35 royal-jali-bg overflow-hidden">
-    <div class="absolute inset-0 bg-gradient-to-br from-saffronmist/45 via-transparent to-royalrose/45 pointer-events-none"></div>
+<!-- HERO LANDING BANNER -->
+<section class="relative pt-6 pb-14 sm:pt-12 sm:pb-20 overflow-hidden bg-ivorysilk border-b border-goldline">
+    <!-- Full-bleed architectural backdrop with soft ivorysilk left fade -->
+    <div class="absolute inset-0 pointer-events-none">
+        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1600&q=80" alt="" class="w-full h-full object-cover object-center opacity-35 sm:opacity-60">
+        <div class="absolute inset-0 bg-gradient-to-r from-ivorysilk via-ivorysilk/95 sm:via-ivorysilk/88 to-ivorysilk/65 sm:to-ivorysilk/20"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-ivorysilk via-transparent to-ivorysilk/45"></div>
+    </div>
+
     <div class="max-w-6xl mx-auto px-4 sm:px-8 relative">
-        <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            <div class="lg:col-span-8 hero-enter">
-                <div class="mb-6 pb-5 border-b border-regalgold/35">
-                    <div class="inline-flex flex-wrap items-center gap-x-2.5 gap-y-1 px-3.5 py-1.5 rounded-full bg-royalindigo text-saffronmist text-[9.5px] sm:text-[10px] uppercase tracking-[0.14em] sm:tracking-[0.18em] mb-3.5 font-semibold shadow-xs">
-                        <span>UP RERA ID: <strong class="text-white">UPRERAAGT-UPDATE</strong></span>
-                        <span class="text-brightgold">•</span><span>GDA &amp; HPDA Specialist</span>
-                        <span class="text-brightgold">•</span><span>10+ Years Legacy</span>
-                    </div>
-                    <div class="text-[11px] sm:text-xs uppercase tracking-[0.18em] sm:tracking-[0.25em] text-regalgold font-bold">Ajay Properties • Principal Real Estate Advisor</div>
-                    <div class="font-serif text-3xl sm:text-6xl lg:text-[62px] font-bold tracking-tight leading-[1.06] mt-1 royal-name-gradient">Ajay Kumar Chaudhary</div>
-                </div>
-                <h1 class="font-serif text-2xl sm:text-5xl leading-[1.12] text-obsidian font-medium">
-                    Distinguished property counsel across <span class="italic font-semibold text-terracotta">Duhai (NH-58)</span> & <span class="italic font-semibold text-emeralddeep">NH-24 Hapur</span>.
-                </h1>
-                <p class="mt-4 sm:mt-6 text-sm sm:text-lg text-muted leading-relaxed max-w-2xl">Over a decade of refined real estate advisory—representing Saya &amp; Landcraft MetroHomes in Duhai (NH-58) alongside near-possession residences at Diya Greencity (NH-24).</p>
-                <div class="mt-7 sm:mt-9 grid grid-cols-2 sm:flex sm:flex-wrap gap-2.5 sm:gap-4">
-                    <a href="#/properties/" class="flex items-center justify-center text-center px-3 sm:px-7 py-3 sm:py-3.5 rounded-full bg-royalindigo text-ivorysilk text-[11px] sm:text-xs font-semibold uppercase tracking-[0.08em] sm:tracking-[0.15em] hover:bg-terracotta transition shadow-md">Browse Residences</a>
-                    <a href="#/corridors/" class="flex items-center justify-center text-center px-3 sm:px-7 py-3 sm:py-3.5 rounded-full bg-gradient-to-r from-saffronmist to-champagne border-2 border-regalgold/60 text-obsidian text-[11px] sm:text-xs font-semibold uppercase tracking-[0.08em] sm:tracking-[0.15em] hover:border-terracotta transition">Region Atlas</a>
+        <div class="grid lg:grid-cols-12 gap-6 lg:gap-8 items-end">
+            <!-- Left Hero Copy + Trust Strip + CTAs + Search Bar -->
+            <div class="lg:col-span-7 hero-enter pb-2">
+                <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-royalindigo text-saffronmist text-[9.5px] sm:text-[10px] uppercase tracking-[0.14em] font-semibold mb-3 shadow-xs border border-brightgold/40">
+                    <span>UP RERA ID: <strong class="text-white">UPRERAAGT-UPDATE</strong></span>
+                    <span class="text-brightgold">•</span>
+                    <span>GDA &amp; HPDA</span>
+                    <span class="text-brightgold">•</span>
+                    <span>10+ Years</span>
                 </div>
 
-                <!-- Quick Property Finder Bar -->
-                <form action="#/properties/" method="get" class="mt-7 sm:mt-8 p-3 rounded-2xl bg-ivorysilk/95 border-2 border-regalgold/40 shadow-md grid grid-cols-1 sm:grid-cols-12 gap-2.5 text-xs">
-                    <input type="text" name="q" placeholder="Search Saya, Diya, Duhai, Plot..." class="sm:col-span-5 bg-white border border-goldline rounded-xl px-3.5 py-2.5 text-obsidian focus:outline-none focus:border-royalindigo">
-                    <select name="corridor" class="sm:col-span-3 bg-white border border-goldline rounded-xl px-3 py-2.5 font-medium">
+                <div class="font-serif italic text-xl sm:text-3xl text-terracotta font-semibold tracking-wide">Ajay Kumar Chaudhary</div>
+                <div class="w-48 sm:w-64 h-0.5 bg-gradient-to-r from-terracotta via-brightgold to-transparent mt-1 mb-3.5"></div>
+
+                <h1 class="font-serif text-3xl sm:text-5xl lg:text-[52px] font-bold text-royalindigo leading-[1.06] tracking-tight">
+                    Your Trusted<br>Real Estate Advisor
+                </h1>
+                <p class="mt-3 sm:mt-4 text-sm sm:text-base text-obsidian/85 leading-relaxed max-w-lg font-medium">
+                    Discover RERA-Verified Residences &amp; Plots Across <span class="text-terracotta font-semibold">NH-58 (Duhai)</span> and <span class="text-emeralddeep font-semibold">NH-24</span>, Ghaziabad &amp; Hapur.
+                </p>
+
+                <!-- 3-Item Concrete Social Proof Strip -->
+                <div class="mt-5 grid grid-cols-3 gap-2 sm:gap-4 max-w-xl py-3 border-y border-regalgold/40 bg-ivorysilk/80 backdrop-blur-xs rounded-2xl px-3 sm:px-4 shadow-xs">
+                    <div class="flex items-center gap-2">
+                        <span class="w-8 h-8 rounded-full bg-royalrose border border-terracotta/40 flex items-center justify-center text-terracotta shrink-0"><i class="fa-solid fa-users text-xs"></i></span>
+                        <div class="leading-tight">
+                            <div class="text-[11px] sm:text-xs font-bold text-royalindigo">500+ Families</div>
+                            <div class="text-[9.5px] sm:text-[10px] text-muted">Guided Safely</div>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 border-l border-regalgold/30 pl-2 sm:pl-3">
+                        <span class="w-8 h-8 rounded-full bg-saffronmist border border-brightgold/60 flex items-center justify-center text-regalgold shrink-0"><i class="fa-solid fa-building-columns text-xs"></i></span>
+                        <div class="leading-tight">
+                            <div class="text-[11px] sm:text-xs font-bold text-royalindigo">80%–85% APF</div>
+                            <div class="text-[9.5px] sm:text-[10px] text-muted">SBI • HDFC • ICICI</div>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 border-l border-regalgold/30 pl-2 sm:pl-3">
+                        <span class="w-8 h-8 rounded-full bg-jadesilk border border-emeralddeep/35 flex items-center justify-center text-emeralddeep shrink-0"><i class="fa-solid fa-shield-halved text-xs"></i></span>
+                        <div class="leading-tight">
+                            <div class="text-[11px] sm:text-xs font-bold text-royalindigo">UP RERA</div>
+                            <div class="text-[9.5px] sm:text-[10px] text-muted">100% Verified</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero CTA Buttons + 15-Min Callback -->
+                <div class="mt-5 flex flex-wrap items-center gap-2.5 sm:gap-3">
+                    <a href="#/properties/" class="flex items-center justify-center gap-1.5 px-5 sm:px-6 py-3 rounded-full bg-terracotta text-ivorysilk border border-brightgold/60 text-[11px] sm:text-xs font-bold uppercase tracking-[0.1em] hover:bg-royalindigo transition shadow-md">
+                        <span>Explore Properties</span><span aria-hidden="true">→</span>
+                    </a>
+                    <button type="button" onclick="openModal('Schedule a Private Site Visit', 'Ghaziabad, Duhai \u0026 NH\u002D24 Hapur', 'PRIVATE_VIEWING')" class="flex items-center justify-center gap-1.5 px-4 sm:px-5 py-3 rounded-full bg-ivorysilk/95 border-2 border-terracotta/55 text-terracotta text-[11px] sm:text-xs font-bold uppercase tracking-[0.08em] hover:bg-royalrose/50 hover:border-terracotta transition shadow-xs">
+                        <i class="fa-regular fa-calendar-check"></i><span>Schedule Visit</span>
+                    </button>
+                    <button type="button" onclick="openModal('Request 15-Min Callback', 'Direct Advisor Call • +91 98XXX-XXXXX', 'CALLBACK')" class="flex items-center justify-center gap-1.5 px-4 py-3 rounded-full bg-saffronmist/90 border border-regalgold/60 text-royalindigo text-[11px] sm:text-xs font-bold hover:bg-champagne transition">
+                        <i class="fa-solid fa-phone text-terracotta"></i><span>15-Min Callback</span>
+                    </button>
+                </div>
+
+                <!-- Quick Property Finder Bar Inside Hero -->
+                <form action="#/properties/" method="get" class="mt-5 p-2.5 rounded-2xl bg-ivorysilk/95 border-2 border-regalgold/45 shadow-md grid grid-cols-1 sm:grid-cols-12 gap-2 text-xs">
+                    <input type="text" name="q" placeholder="Search Saya, Diya, Duhai, Plot..." class="sm:col-span-5 bg-white border border-goldline rounded-xl px-3 py-2 text-obsidian focus:outline-none focus:border-royalindigo">
+                    <select name="corridor" class="sm:col-span-3 bg-white border border-goldline rounded-xl px-2.5 py-2 font-medium">
                         <option value="all">All Corridors</option>
-                        <option value="duhai">Duhai & NH-58</option>
+                        <option value="duhai">Duhai &amp; NH-58</option>
                         <option value="nh24">NH-24 Hapur</option>
                     </select>
-                    <select name="budget" class="sm:col-span-2 bg-white border border-goldline rounded-xl px-3 py-2.5 font-medium">
+                    <select name="budget" class="sm:col-span-2 bg-white border border-goldline rounded-xl px-2.5 py-2 font-medium">
                         <option value="all">Any Budget</option>
                         <option value="under40">Under ₹40L</option>
                         <option value="40to75">₹40L – ₹75L</option>
                         <option value="above75">₹75L+</option>
                     </select>
-                    <button type="submit" class="sm:col-span-2 rounded-xl bg-terracotta text-ivorysilk font-bold uppercase tracking-wider py-2.5 hover:opacity-95 transition">Search</button>
+                    <button type="submit" class="sm:col-span-2 rounded-xl bg-royalindigo text-ivorysilk font-bold uppercase tracking-wider py-2 hover:bg-terracotta transition">Search</button>
                 </form>
             </div>
 
-            <div class="hidden lg:flex lg:col-span-4 justify-center lg:justify-end hero-enter-delay-1">
-                <div class="float-slow w-full max-w-[300px] sm:max-w-[340px] h-[390px] sm:h-[440px] royal-arch bg-gradient-to-b from-royalindigo via-terracotta to-emeralddeep p-1.5 royal-frame">
-                    <div class="w-full h-full royal-arch border-2 border-brightgold bg-gradient-to-b from-ivorysilk via-saffronmist/65 to-jadesilk/75 flex flex-col items-center justify-between text-center p-5 sm:p-6">
-                        <div class="w-36 h-40 royal-arch border-2 border-brightgold bg-[#FAF6EE] overflow-hidden mt-1 shrink-0 flex items-center justify-center shadow-md">
-                            <img src="assets/img/logo.png" alt="Ajay Properties" class="w-28 h-28 object-contain p-1">
+            <!-- Right Advisor Standing Portrait (Seamless Arch Blend over Landscape) -->
+            <div class="hidden lg:flex lg:col-span-5 justify-end items-end hero-enter-delay-1">
+                <div class="relative w-full max-w-[370px] h-[445px] flex items-end justify-center">
+                    <div class="relative w-full h-full royal-arch overflow-hidden border-2 border-brightgold/70 shadow-2xl bg-gradient-to-b from-transparent via-royalindigo/10 to-royalindigo">
+                        <!-- REPLACE_DEMO_ADVISOR_PHOTO: Swap the src URL below with your client's transparent or folded-arms portrait link -->
+                        <img id="demo-advisor-photo" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=80" alt="Ajay Kumar Chaudhary — Real Estate Advisor" class="w-full h-full object-cover object-top">
+                        <div class="absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-royalindigo via-royalindigo/90 to-transparent"></div>
+                        <div class="absolute inset-x-0 bottom-0 p-5 text-center border-b-4 border-terracotta">
+                            <div class="font-serif italic text-2xl font-bold text-saffronmist leading-tight">Ajay Kumar Chaudhary</div>
+                            <div class="text-[11px] uppercase tracking-[0.18em] text-ivorysilk/95 font-semibold mt-0.5">Principal Real Estate Advisor • UP RERA</div>
                         </div>
-                        <div class="my-auto pt-3">
-                            <span class="text-[10px] uppercase tracking-[0.22em] text-terracotta font-bold block">Principal Advisor</span>
-                            <span class="font-serif text-3xl font-bold text-royalindigo mt-1 leading-tight block">Ajay Kumar Chaudhary</span>
-                            <div class="w-14 h-0.5 bg-brightgold mx-auto my-2.5"></div>
-                            <span class="text-[11px] uppercase tracking-[0.14em] text-emeralddeep font-bold block">UP RERA: UPRERAAGT-UPDATE</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- OVERLAPPING FEATURED PROJECTS + VALUE STRIP -->
+<section class="relative z-10 pb-12 sm:pb-16 border-b-2 border-brightgold/35 bg-ivorysilk">
+    <div class="max-w-6xl mx-auto px-4 sm:px-8">
+        <!-- FEATURED PROJECTS 3-CARD STRIP (Lifted onto hero bottom) -->
+        <div class="-mt-8 sm:-mt-10 bg-ivorysilk/95 backdrop-blur-sm rounded-[28px] p-4 sm:p-6 border-2 border-brightgold/55 shadow-xl">
+            <div class="flex items-center gap-4 mb-5">
+                <div class="h-px flex-1 bg-gradient-to-r from-transparent to-terracotta/55"></div>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-royalindigo tracking-tight whitespace-nowrap">Featured <span class="text-terracotta">Projects</span></h2>
+                <div class="h-px flex-1 bg-gradient-to-l from-transparent to-terracotta/55"></div>
+            </div>
+
+            <div class="flex overflow-x-auto no-scrollbar snap-x snap-mandatory gap-4 pb-1 -mx-2 px-2 sm:mx-0 sm:px-0 sm:grid sm:grid-cols-3 sm:gap-5">
+                <!-- Project 1 -->
+                <div class="reveal card-lift min-w-[82vw] max-w-[330px] sm:min-w-0 sm:max-w-none shrink-0 snap-start rounded-2xl bg-ivorysilk border-2 border-brightgold/55 shadow-sm overflow-hidden flex flex-col justify-between">
+                    <div class="relative aspect-[16/9] bg-champagne overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80" alt="Saya — Duhai &amp; NH-58" class="w-full h-full object-cover minimal-img">
+                        <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-royalindigo/90 text-ivorysilk text-[10px] font-semibold backdrop-blur-xs flex items-center gap-1">
+                            <i class="fa-solid fa-location-dot text-brightgold"></i> Duhai &amp; NH-58 (RRTS)
+                        </span>
+                        <span class="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-full bg-saffronmist/95 border border-brightgold text-obsidian text-[10px] font-bold">
+                            GDA Belt
+                        </span>
+                    </div>
+                    <div class="p-4 space-y-2.5 bg-ivorysilk">
+                        <div>
+                            <h3 class="font-serif text-lg sm:text-xl font-bold text-royalindigo truncate">Saya — Duhai &amp; NH-58</h3>
+                            <p class="text-[11px] text-muted truncate mt-0.5">2, 3 &amp; 4 BHK • 1,000–3,000 Sq. Ft.</p>
                         </div>
-                        <div class="w-full pt-3 border-t border-regalgold/40 flex justify-around text-[11px] text-royalindigo font-bold uppercase"><span>GDA</span><span class="text-brightgold">•</span><span>HPDA</span><span class="text-brightgold">•</span><span>RERA</span></div>
+                        <div class="pt-2 border-t border-goldline/70 flex items-center justify-between gap-2">
+                            <div>
+                                <div class="text-xs font-bold text-obsidian">On Request (EOI)</div>
+                                <div class="text-[9.5px] text-muted uppercase tracking-wider">New Launch</div>
+                            </div>
+                            <a href="#/project/saya-duhai-nh58/" class="px-3 py-1.5 rounded-full border border-terracotta/60 bg-royalrose/60 text-[11px] font-bold text-terracotta hover:bg-terracotta hover:text-ivorysilk transition whitespace-nowrap shrink-0">Enquire Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="reveal card-lift min-w-[82vw] max-w-[330px] sm:min-w-0 sm:max-w-none shrink-0 snap-start rounded-2xl bg-ivorysilk border-2 border-brightgold/55 shadow-sm overflow-hidden flex flex-col justify-between">
+                    <div class="relative aspect-[16/9] bg-champagne overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Diya Greencity — NH-24" class="w-full h-full object-cover minimal-img">
+                        <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-royalindigo/90 text-ivorysilk text-[10px] font-semibold backdrop-blur-xs flex items-center gap-1">
+                            <i class="fa-solid fa-location-dot text-brightgold"></i> NH-24 Pilkhuwa &amp; Hapur
+                        </span>
+                        <span class="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-full bg-saffronmist/95 border border-brightgold text-obsidian text-[10px] font-bold">
+                            HPDA Approved
+                        </span>
+                    </div>
+                    <div class="p-4 space-y-2.5 bg-ivorysilk">
+                        <div>
+                            <h3 class="font-serif text-lg sm:text-xl font-bold text-royalindigo truncate">Diya Greencity — NH-24</h3>
+                            <p class="text-[11px] text-muted truncate mt-0.5">2 BHK &amp; 2+Study • 1,140–1,428 Sq. Ft.</p>
+                        </div>
+                        <div class="pt-2 border-t border-goldline/70 flex items-center justify-between gap-2">
+                            <div>
+                                <div class="text-xs font-bold text-obsidian">₹51.30 L* Onwards</div>
+                                <div class="text-[9.5px] text-muted uppercase tracking-wider">UPRERAPRJ705122</div>
+                            </div>
+                            <a href="#/project/diya-greencity-nh24/" class="px-3 py-1.5 rounded-full border border-terracotta/60 bg-royalrose/60 text-[11px] font-bold text-terracotta hover:bg-terracotta hover:text-ivorysilk transition whitespace-nowrap shrink-0">Enquire Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="reveal card-lift min-w-[82vw] max-w-[330px] sm:min-w-0 sm:max-w-none shrink-0 snap-start rounded-2xl bg-ivorysilk border-2 border-brightgold/55 shadow-sm overflow-hidden flex flex-col justify-between">
+                    <div class="relative aspect-[16/9] bg-champagne overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Landcraft MetroHomes" class="w-full h-full object-cover minimal-img">
+                        <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-royalindigo/90 text-ivorysilk text-[10px] font-semibold backdrop-blur-xs flex items-center gap-1">
+                            <i class="fa-solid fa-location-dot text-brightgold"></i> Duhai &amp; NH-58 (RRTS)
+                        </span>
+                        <span class="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-full bg-saffronmist/95 border border-brightgold text-obsidian text-[10px] font-bold">
+                            GDA Sanctioned
+                        </span>
+                    </div>
+                    <div class="p-4 space-y-2.5 bg-ivorysilk">
+                        <div>
+                            <h3 class="font-serif text-lg sm:text-xl font-bold text-royalindigo truncate">Landcraft MetroHomes</h3>
+                            <p class="text-[11px] text-muted truncate mt-0.5">1, 2 &amp; 3 BHK • Ready / Phase-2</p>
+                        </div>
+                        <div class="pt-2 border-t border-goldline/70 flex items-center justify-between gap-2">
+                            <div>
+                                <div class="text-xs font-bold text-obsidian">₹24.00 L* Onwards</div>
+                                <div class="text-[9.5px] text-muted uppercase tracking-wider">UPRERAPRJ17395</div>
+                            </div>
+                            <a href="#/project/landcraft-metrohomes-duhai/" class="px-3 py-1.5 rounded-full border border-terracotta/60 bg-royalrose/60 text-[11px] font-bold text-terracotta hover:bg-terracotta hover:text-ivorysilk transition whitespace-nowrap shrink-0">Enquire Now →</a>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
 
+        <!-- ROYAL INDIGO VALUE STRIP + BRICK-RED & GOLD EXPERT ADVICE CTA -->
+        <div class="mt-6 sm:mt-8 rounded-2xl bg-royalindigo text-ivorysilk border-2 border-brightgold/60 border-b-4 border-b-terracotta shadow-lg overflow-hidden grid lg:grid-cols-12 items-stretch">
+            <div class="lg:col-span-9 grid grid-cols-2 sm:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-white/15 px-4 py-3.5 sm:py-4 gap-y-3 sm:gap-y-0">
+                <div class="flex items-center gap-2.5 pr-2">
+                    <span class="w-8 h-8 rounded-lg bg-brightgold/20 border border-brightgold/50 flex items-center justify-center text-saffronmist shrink-0"><i class="fa-solid fa-house-chimney text-xs"></i></span>
+                    <div class="leading-tight">
+                        <div class="text-xs font-bold text-white">Prime Locations</div>
+                        <div class="text-[10px] text-champagne/80">(NH-58 &amp; NH-24)</div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2.5 sm:pl-4 pr-2">
+                    <span class="w-8 h-8 rounded-lg bg-brightgold/20 border border-brightgold/50 flex items-center justify-center text-saffronmist shrink-0"><i class="fa-solid fa-handshake text-xs"></i></span>
+                    <div class="leading-tight">
+                        <div class="text-xs font-bold text-white">Trusted Advisory</div>
+                        <div class="text-[10px] text-champagne/80">&amp; Transparent Deals</div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2.5 sm:pl-4 pr-2 pt-2 sm:pt-0">
+                    <span class="w-8 h-8 rounded-lg bg-brightgold/20 border border-brightgold/50 flex items-center justify-center text-saffronmist shrink-0"><i class="fa-solid fa-shield-check text-xs"></i></span>
+                    <div class="leading-tight">
+                        <div class="text-xs font-bold text-white">RERA Compliant</div>
+                        <div class="text-[10px] text-champagne/80">Verified Properties</div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2.5 sm:pl-4 pt-2 sm:pt-0">
+                    <span class="w-8 h-8 rounded-lg bg-brightgold/20 border border-brightgold/50 flex items-center justify-center text-saffronmist shrink-0"><i class="fa-solid fa-users text-xs"></i></span>
+                    <div class="leading-tight">
+                        <div class="text-xs font-bold text-white">Happy Clients</div>
+                        <div class="text-[10px] text-champagne/80">Our Biggest Strength</div>
+                    </div>
+                </div>
+            </div>
+            <a href="https://wa.me/919800000000" target="_blank" rel="noopener" class="lg:col-span-3 bg-gradient-to-r from-brightgold to-saffronmist text-obsidian px-5 py-3.5 flex flex-col items-center justify-center text-center hover:opacity-95 transition">
+                <span class="font-serif text-base font-bold text-royalindigo leading-none">Get Expert Advice</span>
+                <span class="mt-1.5 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emeralddeep text-ivorysilk text-[11px] font-bold">
+                    <i class="fa-brands fa-whatsapp text-emerald-300"></i> Chat on WhatsApp →
+                </span>
+            </a>
+        </div>
+
         <!-- Developer Mandates & Bank Partners -->
-        <div class="mt-10 sm:mt-16 pt-7 sm:pt-10 border-t border-regalgold/35 space-y-6 sm:space-y-8">
+        <div class="mt-10 sm:mt-14 pt-7 sm:pt-9 border-t border-regalgold/35 space-y-6 sm:space-y-8">
             <div class="flex flex-wrap justify-between items-center gap-2">
                 <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.16em] sm:tracking-[0.2em] text-royalindigo font-bold">Partner Developers</span>
                 <a href="#/builders/" class="text-xs font-bold text-terracotta underline">All Builders →</a>
@@ -919,7 +1096,7 @@
         </div>
 
         <form onsubmit="submitOwnerForm(event)" class="lg:col-span-7 bg-ivorysilk p-8 sm:p-10 rounded-[32px] border-2 border-regalgold/45 royal-frame space-y-6">
-            <input type="hidden" name="csrfmiddlewaretoken" value="aJOqOB9nhXykBH1Bvnocy3teXmJuWZXgwvWLSaXINd3Fpc7aoquOC5awdYBADwNH">
+            <input type="hidden" name="csrfmiddlewaretoken" value="MLXmgIhGXu8euoMsOpbWbvvc9mMuCSrqWwISz5TwTDtk3yRE19w4VJ7LWBoKNnwU">
             <div class="grid sm:grid-cols-2 gap-6">
                 <div><label class="block text-xs text-royalindigo font-semibold mb-1.5">Your Name *</label><input type="text" id="owner-name" required placeholder="Full name" class="w-full border-b-2 border-goldline py-2.5 text-sm bg-transparent focus:outline-none focus:border-terracotta"></div>
                 <div><label class="block text-xs text-royalindigo font-semibold mb-1.5">Phone / WhatsApp *</label><input type="tel" id="owner-phone" required placeholder="+91 98XXX-XXXXX" class="w-full border-b-2 border-goldline py-2.5 text-sm bg-transparent focus:outline-none focus:border-terracotta"></div>
@@ -1564,7 +1741,7 @@
                 <div><span class="text-[#5D544B] uppercase text-[10px] font-bold block">Approval</span><span class="text-base font-bold text-[#1B2A4A]">HPDA • UPRERAPRJ705122</span></div>
             </div>
 
-            <div class="text-xs text-[#5D544B]"><strong>Location : </strong> Main NH-24 near Pilkhuwa Toll Plaza, Hapur • <strong>RERA:</strong> UPRERAPRJ705122</div>
+            <div class="text-xs text-[#5D544B]"><strong>Location:</strong> Main NH-24 near Pilkhuwa Toll Plaza, Hapur • <strong>RERA:</strong> UPRERAPRJ705122</div>
 
             <p class="text-sm text-[#5D544B] leading-relaxed">2 BHK (1,140 sq.ft. super / 1,042 sq.ft. carpet) and 2 BHK + Study (1,428 sq.ft. super) apartments on Main NH-24 near Pilkhuwa Toll Plaza. Structural design vetted by IIT Roorkee with 20-ft high entrance lobbies and 3 high-speed lifts per tower.</p>
 
@@ -1872,7 +2049,7 @@
             <h3 id="modal-heading" class="font-serif text-3xl font-bold text-royalindigo mt-1">Request Details</h3>
             <p id="modal-sub" class="text-xs text-muted mt-1">Selected Property</p>
             <form onsubmit="submitModal(event)" class="mt-6 space-y-4">
-                <input type="hidden" name="csrfmiddlewaretoken" value="b8bJUe2OssKVFlMXmR8eUnOOlqCXYInLxUj4YNQ9YIfgtQSwfUeQYpv6B2u3Ffdc">
+                <input type="hidden" name="csrfmiddlewaretoken" value="jkjXN10c0jn2BwQYqMArOADWQvEuwNI4t54t6oC2WsI8aGVaDwVzyOfvDKgKHiNy">
                 <div><label class="block text-xs text-royalindigo font-semibold mb-1">Full Name *</label><input type="text" id="m-name" required placeholder="Your name" class="w-full border-b-2 border-goldline py-2.5 text-sm text-obsidian focus:outline-none focus:border-terracotta bg-transparent"></div>
                 <div><label class="block text-xs text-royalindigo font-semibold mb-1">Phone / WhatsApp *</label><input type="tel" id="m-phone" required placeholder="+91 98XXX-XXXXX" class="w-full border-b-2 border-goldline py-2.5 text-sm text-obsidian focus:outline-none focus:border-terracotta bg-transparent"></div>
                 <div><label class="block text-xs text-royalindigo font-semibold mb-1">Configuration</label><select id="m-config" class="w-full border-b-2 border-goldline py-2.5 text-sm text-obsidian bg-transparent"><option>2 BHK / 2 BHK + Study</option><option>3 BHK Residence</option><option>4 BHK Residence</option><option>Residential Plot</option></select></div>
